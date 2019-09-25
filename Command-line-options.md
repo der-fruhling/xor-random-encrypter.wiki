@@ -13,7 +13,8 @@ xorenc encrypt liams-secrets-no-touchy.txt
 ```shell script
 xorenc decrypt <in-file>
 ```
-Decrypts in-file using itself. (create: archive.bin)
+Decrypts in-file using itself. (create: archive.bin)  
+Example:
 ```shell script
 xorenc decrypt liams-secrets-no-touchy.aiz
 ```
